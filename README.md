@@ -26,4 +26,4 @@ resttsllm-skill/
 Replace only `references/xunit-example.md` with an equivalent example in your stack (Java REST Assured + JUnit, Python PyTest, …). Stage I (persona) and Step A (OAS→TSL) are reused unchanged — the TSL layer is language-independent.
 
 ## Provenance
-RestTSLLM — T. Barradas, *Combining TSL and LLM to Automate REST API Testing* (UFF); core published at SBES 2025. Built from the project's original system command, conversion prompts, and worked examples in `content/git-repository/general-files/`.
+RestTSLLM — T. Barradas, *Combining TSL and LLM to Automate REST API Testing* (UFF); core published at SBES 2025. Github of experimental evaluation: https://github.com/uffsoftwaretesting/RestTSLLM
